@@ -19,7 +19,7 @@ markdown file that describe about me
 
 ### 🚀 Featured Projects
 
-* **[Webriceexpert / AI Rice Cultivation Platform (Thesis)]** *(Link your repo)*
+* **[Webriceexpert / AI Rice Cultivation Platform (Thesis)]** 
   * Developed an end-to-end intelligent web platform with a dynamic cultivation calendar and administrative dashboard using **React, FastAPI, and ASP.NET Core**.
   * Architected a production-ready **RAG pipeline** with LangChain, ChromaDB, and the Gemini API for grounded AI chat responses.
 
